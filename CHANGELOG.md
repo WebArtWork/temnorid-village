@@ -1,8 +1,9 @@
 # Changelog
 
-## Unreleased
+## 0.1.1
 
 - `VillageView.WorldScale` (default 2.5): the village and farm are drawn 2.5 times bigger (buildings, distances, plots, labels), so a house is no longer smaller than a few players and the places are not crowded. The layout in metres is unchanged.
+- Engine dependencies are declared in `package.json`, so a registry resolves the whole tree.
 
 ## 0.1.0
 
